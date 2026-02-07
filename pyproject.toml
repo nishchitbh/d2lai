@@ -3,12 +3,11 @@ name = "d2lai"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.9"
 dependencies = [
-    "ipykernel>=7.1.0",
-    "notebook>=7.5.2",
-    "openvino>=2025.4.1",
-    "pandas>=2.3.3",
-    "torch>=2.9.1",
-    "torchvision>=0.24.1",
+    "d2l==1.0.3",
+    "ipykernel>=6.31.0",
+    "notebook>=7.5.3",
+    "torch==2.0.0",
+    "torchvision==0.15.1",
 ]
